@@ -1,0 +1,20 @@
+{
+  "name": "smart-lead-bot-backend",
+  "version": "1.0.0",
+  "description": "Backend server for Adaptive Smart Lead Qualification Bot",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
